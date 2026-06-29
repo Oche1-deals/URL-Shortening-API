@@ -64,7 +64,7 @@ src
 ### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/url-shortener.git
+git clone https://github.com/Oche1-deals/URL-Shortening-API.git
 
 cd url-shortener
 ```
